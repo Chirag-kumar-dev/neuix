@@ -1,0 +1,7 @@
+{
+  "extends": "../../tooling/tsconfig/react-app.json",
+  "compilerOptions": {
+    "rootDir": "."
+  },
+  "include": ["src/**/*", "vite.config.ts", "vitest.config.ts", "eslint.config.mjs"]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@neuix/playground",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Neuix playground app",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 5174",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "type-check": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@neuix/ai": "workspace:*",
+    "@neuix/core": "workspace:*",
+    "@neuix/resilience": "workspace:*",
+    "@neuix/tokens": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@neuix/eslint-config": "workspace:*",
+    "@neuix/vitest-config": "workspace:*",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.19.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.3",
+    "vite": "^5.4.12",
+    "vitest": "^3.0.5"
+  }
+}

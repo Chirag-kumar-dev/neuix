@@ -1,0 +1,41 @@
+{
+  "name": "@neuix/docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Neuix documentation app",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "type-check": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@neuix/ai": "workspace:*",
+    "@neuix/behavioral": "workspace:*",
+    "@neuix/compliance": "workspace:*",
+    "@neuix/core": "workspace:*",
+    "@neuix/observability": "workspace:*",
+    "@neuix/resilience": "workspace:*",
+    "@neuix/security": "workspace:*",
+    "@neuix/tokens": "workspace:*",
+    "@neuix/types": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@neuix/eslint-config": "workspace:*",
+    "@neuix/vitest-config": "workspace:*",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.19.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.3",
+    "vite": "^5.4.12",
+    "vitest": "^3.0.5"
+  }
+}

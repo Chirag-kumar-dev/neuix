@@ -1,0 +1,29 @@
+{
+  "name": "@neuix/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared ESLint flat config for Neuix",
+  "exports": {
+    ".": "./eslint.config.js"
+  },
+  "files": ["eslint.config.js"],
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node -e \"process.exit(0)\"",
+    "type-check": "node -e \"process.exit(0)\"",
+    "clean": "node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "@eslint/js": "^9.19.0",
+    "eslint": "^9.19.0",
+    "globals": "^15.14.0",
+    "typescript-eslint": "^8.22.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

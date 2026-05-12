@@ -1,0 +1,26 @@
+{
+  "name": "neuix-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Neuix monorepo",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,mts,cts,js,mjs,cjs,md,json}\"",
+    "clean": "turbo run clean && rimraf node_modules",
+    "type-check": "turbo run type-check"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "rimraf": "^6.0.1",
+    "turbo": "^2.0.0",
+    "typescript": "^5.7.3"
+  } ,
+  "packageManager": "pnpm@10.13.1",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@neuix/tsconfig",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared TypeScript configuration for Neuix",
+  "files": ["*.json"],
+  "scripts": {
+    "lint": "node -e \"process.exit(0)\"",
+    "test": "node -e \"process.exit(0)\"",
+    "type-check": "node -e \"process.exit(0)\"",
+    "clean": "node -e \"process.exit(0)\""
+  }
+}

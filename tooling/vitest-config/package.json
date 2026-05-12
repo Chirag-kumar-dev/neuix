@@ -1,0 +1,28 @@
+{
+  "name": "@neuix/vitest-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared Vitest configuration for Neuix",
+  "exports": {
+    ".": {
+      "types": "./vitest-config.d.ts",
+      "import": "./vitest.shared.mjs",
+      "default": "./vitest.shared.mjs"
+    }
+  },
+  "types": "./vitest-config.d.ts",
+  "files": ["vitest.shared.mjs", "vitest-config.d.ts"],
+  "scripts": {
+    "lint": "node -e \"process.exit(0)\"",
+    "test": "vitest run -c vitest.shared.mjs",
+    "type-check": "node -e \"process.exit(0)\"",
+    "clean": "node -e \"process.exit(0)\""
+  },
+  "peerDependencies": {
+    "vitest": ">=3.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.5"
+  }
+}

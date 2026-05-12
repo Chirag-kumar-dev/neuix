@@ -1,0 +1,35 @@
+{
+  "name": "@neuix/storybook",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Neuix Storybook",
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "build": "storybook build -o storybook-static",
+    "lint": "eslint stories .storybook",
+    "test": "vitest run",
+    "type-check": "tsc --noEmit",
+    "clean": "rimraf storybook-static"
+  },
+  "dependencies": {
+    "@neuix/core": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@neuix/eslint-config": "workspace:*",
+    "@neuix/vitest-config": "workspace:*",
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/react": "^8.6.14",
+    "@storybook/react-vite": "^8.6.14",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "eslint": "^9.19.0",
+    "rimraf": "^6.0.1",
+    "storybook": "^8.6.14",
+    "typescript": "^5.7.3",
+    "vite": "^5.4.12",
+    "vitest": "^3.0.5"
+  }
+}
